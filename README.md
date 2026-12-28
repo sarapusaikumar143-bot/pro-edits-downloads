@@ -10,6 +10,10 @@ Created by SaiTejKumar / Mr Sarapu.
 
 This is an early-access release for new installations. The old v9.4 signing certificate differs; back up all important projects and verify the backup before making any change to an existing v9.4 installation. Physical-device performance, gallery/upgrade completion, and in-app Google Drive authentication are still being verified.
 
+### Live caption service update — 28 December 2026
+
+The server now uses Gemini Transcribe 1 with automatic fallback to the previous word-timed speech model and a cooldown on rate-limit errors. Live short Telugu and English speech tests passed. Existing v9.5.1 installs receive this server update without reinstalling. Free-tier quota limits still apply; longer recordings and physical-device tests remain unverified.
+
 [Official Pro Edits website](https://proeditsbysarapu.blogspot.com/)
 
 This repository contains public download and release information only. Private application source, backend credentials and signing keys are not included.
