@@ -2,18 +2,26 @@
 
 Created by SaiTejKumar / Mr Sarapu.
 
-## v9.5.1 — Public Early Access
+## v9.5.2 — Public Early Access
 
-[Download the signed APK (134.12 MiB)](https://github.com/sarapusaikumar143-bot/pro-edits-downloads/releases/download/v9.5.1/Pro-Edits-v9.5.1.apk)
+[Download the signed APK (138.22 MiB)](https://github.com/sarapusaikumar143-bot/pro-edits-downloads/releases/download/v9.5.2/Pro-Edits-v9.5.2.apk)
 
-[Release notes and verified checksum](https://github.com/sarapusaikumar143-bot/pro-edits-downloads/releases/tag/v9.5.1)
+[Release notes and SHA-256 checksum](https://github.com/sarapusaikumar143-bot/pro-edits-downloads/releases/tag/v9.5.2)
 
-This is an early-access release for new installations. The old v9.4 signing certificate differs; back up all important projects and verify the backup before making any change to an existing v9.4 installation. Fresh installation, launch, gallery import and background resume passed on Android 14 (API 34) emulator. Physical-device performance, v9.4 direct upgrade and in-app Google Drive authentication remain unverified.
+New categorized ANU, Telugu and English fonts; 53 licensed new faces, larger caption and animation previews, and reduced idle preview work. Fresh installation, launch, gallery import and background resume passed on Android 14 emulator. Actual renderer tests passed for 45-second 720p, 2K and 4K ANU-caption exports, and portable project backup/restore.
 
-### Live caption service update — 28 December 2026
+**Important:** This is an early-access release. Physical-phone performance and actual Google account authorization still need verification. v9.4 uses a different signing certificate; do not uninstall it or erase project data before obtaining a verified portable backup. v9.5.1 and v9.5.2 share the permanent release signing certificate.
 
-The server now uses Gemini Transcribe 1 with automatic fallback to the previous word-timed speech model and a cooldown on rate-limit errors. Live short Telugu and English word-timed speech tests and Telugu-to-Tenglish conversion passed. Existing v9.5.1 installs receive this server update without reinstalling. Free-tier quota limits still apply; longer recordings and physical-device tests remain unverified.
+### Web editor
 
-[Official Pro Edits website](https://proeditsbysarapu.blogspot.com/)
+[Official Blogger website](https://proeditsbysarapu.blogspot.com/?section=app) · [Live web editor](https://pro-edits-web-preview.onrender.com/)
+
+The web editor now includes the new categorized fonts and larger animation previews.
+
+### Caption service
+
+Live Telugu and English word-timed speech tests passed with the Android application origin. Provider free-tier quotas still apply.
+
+[Previous release v9.5.1](https://github.com/sarapusaikumar143-bot/pro-edits-downloads/releases/tag/v9.5.1)
 
 This repository contains public download and release information only. Private application source, backend credentials and signing keys are not included.
